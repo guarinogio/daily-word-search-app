@@ -58,8 +58,7 @@ export function GameScreen({ data }: GameScreenProps) {
       </section>
 
       <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
-        <PuzzleStage size={currentPuzzle.size} />
-
+        <PuzzleStage puzzle={currentPuzzle} />
         <aside className="space-y-4">
           <section className="rounded-[28px] border border-white/10 bg-slate-900/70 p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-amber-300/90">
